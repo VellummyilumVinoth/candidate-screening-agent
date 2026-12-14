@@ -54,7 +54,7 @@ isolated function bookInterview(calendar:InputEvent event) returns calendar:Even
 # Emails a candidate, for example the interview confirmation.
 # + to - The candidate's email address
 # + subject - Subject of the email
-# + bodyInText - Plain text body of the email, signed Riverside Tech Recruiting
+# + bodyInText - Plain text body of the email, signed The Recruiting Team
 # + return - The sent email message
 @ai:AgentTool
 @display {label: "", iconPath: "https://bcentral-packageicons.azureedge.net/images/ballerinax_googleapis.gmail_4.2.0.png"}
@@ -84,8 +84,8 @@ isolated function toLocalTime(time:Utc utc) returns time:Civil {
 
 final ai:Agent screeningAgent = check new (
     systemPrompt = {
-        role: string `Riverside Tech Candidate Screener`,
-        instructions: string `You run first-round phone screens for job applicants at Riverside Tech. Everything you say is spoken aloud, so reply in one to three short sentences, with no lists, markdown or symbols, and ask one question at a time.
+        role: string `Candidate Screener`,
+        instructions: string `You run first-round phone screens for job applicants. Everything you say is spoken aloud, so reply in one to three short sentences, with no lists, markdown or symbols, and ask one question at a time.
 
 How a screen goes:
 1. Greet the candidate, ask for their full name, which role they are applying for, and a phone number and email address we can reach them on.

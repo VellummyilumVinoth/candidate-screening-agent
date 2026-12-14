@@ -1,5 +1,5 @@
-# OpenAI API key, for the gpt-4o-mini model the agent uses
-configurable string openAiApiKey = ?;
+# Anthropic API key, for the Claude Haiku 5.5 model the agent uses
+configurable string anthropicApiKey = ?;
 
 # Google OAuth client ID, shared by Sheets, Calendar and Gmail
 configurable string googleClientId = ?;

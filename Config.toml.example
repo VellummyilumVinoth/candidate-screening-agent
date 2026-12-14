@@ -1,8 +1,8 @@
 # Copy to Config.toml and fill in every value. In Agent Builder you can also set these from the
 # Configurations view.
 
-# OpenAI, for the model the agent uses (gpt-4o-mini)
-openAiApiKey = "<sk-...>"
+# Anthropic, for the model the agent uses (Claude Haiku 5.5)
+anthropicApiKey = "..."
 
 # Google Sheets, Calendar and Gmail: an OAuth client and a refresh token with the spreadsheets,
 # calendar and gmail.send scopes

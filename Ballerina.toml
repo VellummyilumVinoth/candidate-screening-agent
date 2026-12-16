@@ -7,3 +7,4 @@ title = "Candidate Screening Agent"
 
 [build-options]
 sticky = true
+observabilityIncluded = true
